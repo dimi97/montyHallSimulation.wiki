@@ -6,4 +6,4 @@ A few months after my 14-year-old brother @gelis07 became interested in programm
 
 He was dissatisfied with simply looking at numbers and "win" or "lose" messages at the terminal, so he created a visual simulation in C# using Unity. I then stole it from him to upload it on my own Github to showcase how good of a teacher I am.
 
-All the code written for this simulation and all the images produced are his.
+All the code written for this simulation and all the images produced are his. https://github.com/gelis07
